@@ -1,6 +1,10 @@
 # C & S Room Checker
 
-A lightweight, zero-dependency classroom and lab availability checker — with teacher room reservations — built for **COMSATS University Islamabad** (Block **C** and Block **S**).
+[![Live on Vercel](https://img.shields.io/badge/Live%20Demo-cs--room--checker.vercel.app-000000?style=flat&logo=vercel)](https://cs-room-checker.vercel.app)
+
+A lightweight, zero-dependency classroom and lab availability checker — with teacher room reservations — built for **COMSATS University Islamabad, Abbottabad Campus** (Block **C** and Block **S**).
+
+**Live App:** https://cs-room-checker.vercel.app
 
 Runs locally with plain Python (`python hello.py`) using only the standard library, and deploys to Vercel as a Python Serverless Function (`api/index.py`).
 
@@ -208,6 +212,8 @@ Open **http://127.0.0.1:8000** in your browser.
 ---
 
 ## Deploying to Vercel
+
+**Live production URL:** https://cs-room-checker.vercel.app
 
 This repo includes `vercel.json` and `api/index.py`:
 
