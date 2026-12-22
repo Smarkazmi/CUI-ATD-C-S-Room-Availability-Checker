@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{hello.py,logo.png}"
+    }
+  },
+  "rewrites": [
+    { "source": "/", "destination": "/api/index" },
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/logo.png", "destination": "/api/index" },
+    { "source": "/favicon.ico", "destination": "/api/index" }
+  ]
+}

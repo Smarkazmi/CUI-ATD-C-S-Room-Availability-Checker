@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+reservations.json
+.vercel/
+.env
+.env.*
